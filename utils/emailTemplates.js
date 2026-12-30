@@ -20,7 +20,7 @@ const COPY = {
     en: {
         shipped: {
             subject: 'Your Tibet417 order {{orderNumber}} is on its way',
-            preheader: 'Your parcel has left our workshop in St. Gallen.',
+            preheader: 'Your parcel has left our workshop in Winterthur.',
             heading: 'Your order is on its way',
             intro: 'Hello {{firstName}}, your order {{orderNumber}} has been handed over to {{carrierName}}.',
         },
@@ -42,12 +42,12 @@ const COPY = {
         etaLabel: 'Estimated delivery',
         cta: 'Track your package',
         viewOrder: 'View your order',
-        footer: 'Tibet417 · Bahnhofplatz 5, 9000 St. Gallen · tibet417@gmail.com',
+        footer: 'Tibet417 · Neumühlestrasse 65, 8406 Winterthur · tibet417@gmail.com',
     },
     de: {
         shipped: {
             subject: 'Ihre Tibet417 Bestellung {{orderNumber}} ist unterwegs',
-            preheader: 'Ihr Paket hat unser Atelier in St. Gallen verlassen.',
+            preheader: 'Ihr Paket hat unser Atelier in Winterthur verlassen.',
             heading: 'Ihre Bestellung ist unterwegs',
             intro: 'Guten Tag {{firstName}}, Ihre Bestellung {{orderNumber}} wurde {{carrierName}} übergeben.',
         },
@@ -69,12 +69,12 @@ const COPY = {
         etaLabel: 'Voraussichtliche Lieferung',
         cta: 'Sendung verfolgen',
         viewOrder: 'Bestellung ansehen',
-        footer: 'Tibet417 · Bahnhofplatz 5, 9000 St. Gallen · tibet417@gmail.com',
+        footer: 'Tibet417 · Neumühlestrasse 65, 8406 Winterthur · tibet417@gmail.com',
     },
     fr: {
         shipped: {
             subject: 'Votre commande Tibet417 {{orderNumber}} est en route',
-            preheader: 'Votre colis a quitté notre atelier à St-Gall.',
+            preheader: 'Votre colis a quitté notre atelier à Winterthur.',
             heading: 'Votre commande est en route',
             intro: 'Bonjour {{firstName}}, votre commande {{orderNumber}} a été remise à {{carrierName}}.',
         },
@@ -96,12 +96,12 @@ const COPY = {
         etaLabel: 'Livraison estimée',
         cta: 'Suivre votre colis',
         viewOrder: 'Voir votre commande',
-        footer: 'Tibet417 · Bahnhofplatz 5, 9000 St-Gall · tibet417@gmail.com',
+        footer: 'Tibet417 · Neumühlestrasse 65, 8406 Winterthur · tibet417@gmail.com',
     },
     it: {
         shipped: {
             subject: 'Il suo ordine Tibet417 {{orderNumber}} è in viaggio',
-            preheader: 'Il suo pacco ha lasciato il nostro atelier a San Gallo.',
+            preheader: 'Il suo pacco ha lasciato il nostro atelier a Winterthur.',
             heading: 'Il suo ordine è in viaggio',
             intro: 'Buongiorno {{firstName}}, il suo ordine {{orderNumber}} è stato consegnato a {{carrierName}}.',
         },
@@ -123,7 +123,7 @@ const COPY = {
         etaLabel: 'Consegna prevista',
         cta: 'Traccia il pacco',
         viewOrder: 'Vedi il tuo ordine',
-        footer: 'Tibet417 · Bahnhofplatz 5, 9000 San Gallo · tibet417@gmail.com',
+        footer: 'Tibet417 · Neumühlestrasse 65, 8406 Winterthur · tibet417@gmail.com',
     },
 }
 
@@ -139,7 +139,7 @@ const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => (
 ))
 
 /**
- * Swiss regional tags, not the bare language: the shop ships from St. Gallen,
+ * Swiss regional tags, not the bare language: the shop ships from Winterthur,
  * so 'de-CH' (2. September 2026) is right and 'de-DE' is not. Mirrors
  * LOCALE_MAP in the storefront's config/site.js.
  */

@@ -35,7 +35,7 @@ export const normalizeLocale = (locale) =>
     SUPPORTED_LOCALES.includes(locale) ? locale : DEFAULT_LOCALE
 
 /**
- * Carriers this shop actually ships with, outbound from St. Gallen.
+ * Carriers this shop actually ships with, outbound from Winterthur.
  *
  * `urlTemplate` is a string rather than a function so the whole array
  * serializes straight to JSON for GET /api/order/meta. `{number}` is
